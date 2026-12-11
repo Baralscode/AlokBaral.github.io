@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alok Baral | SOC and Incident Response Analyst</title>
+<meta name="description" content="Alok Baral, Cyber Security Analyst. SIEM, incident response, phishing and malware analysis, detection engineering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<div class="shell">
+<aside class="rail">
+  <a class="brand" href="#home"><span class="logo">AB</span><span>Alok Baral</span></a>
+  <nav id="nav" aria-label="Main">
+    <a href="#home"><i>01</i><span>Home</span></a>
+    <a href="#process"><i>02</i><span>Process</span></a>
+    <a href="#work"><i>03</i><span>Work</span></a>
+    <a href="#cases"><i>04</i><span>Cases</span></a>
+    <a href="#skills"><i>05</i><span>Skills</span></a>
+    <a href="#contact"><i>06</i><span>Contact</span></a>
+  </nav>
+  <button class="theme" id="theme" aria-pressed="false">Dark mode</button>
+</aside>
+
+<main>
+<section id="home" class="hero">
+  <div class="hl">
+    <p class="status"><i class="dot"></i>Open to SOC L2 roles</p>
+    <h1>Alok<br>Baral</h1>
+    <p class="role">Cyber Security Analyst</p>
+    <p class="lead">I investigate alerts, hunt for threats and write the detection rules that catch them earlier. SIEM, EDR, phishing and malware analysis are my daily work.</p>
+    <div class="btns"><a class="btn main" href="mailto:alokbaral108@gmail.com">Email me</a><a class="btn" href="#work">See my work</a></div>
+  </div>
+  <div class="radar" aria-hidden="true">
+    <div class="sweep"></div>
+    <span class="blip b1"><em>Phishing</em></span>
+    <span class="blip b2"><em>Malware</em></span>
+    <span class="blip b3"><em>Suspicious login</em></span>
+    <span class="blip b4"><em>Rogue process</em></span>
+    <span class="core">AB</span>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="stats">
+    <div><b data-count="4">4</b><span>certifications</span></div>
+    <div><b data-count="3">3</b><span>roles</span></div>
+    <div><b data-count="2">2</b><span>client projects</span></div>
+  </div>
+  <div class="feed" aria-label="Sample alert queue">
+    <p class="ft">Sample alert queue <small>illustrative</small></p>
+    <ul id="feed"></ul>
+  </div>
+</section>
+
+<section class="about card reveal">
+  <p>I’m a SOC analyst with hands-on experience in SIEM operations, incident response, phishing and malware analysis, and detection engineering. I strengthen defenses by creating and tuning detection rules, monitoring the dark web and documenting every incident clearly so the next analyst can pick it up.</p>
+  <p class="edu"><b>B.Tech, Computer Science and Engineering</b> Galgotias College of Engineering and Technology, 2021 to 2024. <b>Diploma in Computer Science</b> Galgotias University, 2019 to 2021.</p>
+</section>
+
+<section id="process" class="sec">
+  <h2>How I work an incident</h2>
+  <p class="sub">A simplified view of how I handle a reported phishing email. Pick a step.</p>
+  <div class="steps card reveal">
+    <div class="tabs" role="tablist" aria-label="Incident steps">
+      <button role="tab" aria-selected="true" aria-controls="p0" id="t0"><i>1</i>Triage</button>
+      <button role="tab" aria-selected="false" aria-controls="p1" id="t1" tabindex="-1"><i>2</i>Analyze</button>
+      <button role="tab" aria-selected="false" aria-controls="p2" id="t2" tabindex="-1"><i>3</i>Contain</button>
+      <button role="tab" aria-selected="false" aria-controls="p3" id="t3" tabindex="-1"><i>4</i>Detect</button>
+      <button role="tab" aria-selected="false" aria-controls="p4" id="t4" tabindex="-1"><i>5</i>Document</button>
+    </div>
+    <div class="panel" role="tabpanel" id="p0" aria-labelledby="t0"><h3>Triage the report</h3><p>I sort incoming reports from the shared mailbox into spam, phishing and third-party incidents, and decide what needs a deeper look first.</p><p class="tags"><span>Mailbox triage</span><span>Prioritization</span></p></div>
+    <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden><h3>Analyze the evidence</h3><p>I check suspicious links, attachments and IPs in a sandbox, then confirm what happened by reading the logs.</p><p class="tags"><span>VMRay sandbox</span><span>Microsoft Sentinel</span><span>Log analysis</span></p></div>
+    <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden><h3>Contain the threat</h3><p>I purge the malicious messages, block bad domains and addresses, and look at affected endpoints for suspicious processes.</p><p class="tags"><span>Email purge</span><span>Domain blocking</span><span>CrowdStrike EDR</span><span>Microsoft Defender</span></p></div>
+    <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden><h3>Detect it earlier next time</h3><p>I turn what I learned into SIEM detection rules, aligned with MITRE ATT&amp;CK, and tune them to cut false positives.</p><p class="tags"><span>KQL</span><span>MITRE ATT&amp;CK</span><span>Rule tuning</span></p></div>
+    <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden><h3>Write it down</h3><p>I document the findings and recommendations for the SOC knowledge base and escalation reports, so the next analyst starts ahead.</p><p class="tags"><span>Knowledge base</span><span>Escalation reports</span></p></div>
+  </div>
+</section>
+
+<section id="work" class="sec">
+  <h2>Experience</h2>
+  <div class="job card reveal">
+    <div class="when"><b>Jun 2025<br>to present</b><span>Bangalore</span></div>
+    <div><h3>Cyber Security Analyst <small>Wipro</small></h3>
+    <ul>
+      <li>Monitor and respond to security incidents using Microsoft Sentinel and Defender.</li>
+      <li>Investigate phishing and malware with sandbox testing in VMRay, validating suspicious links and attachments.</li>
+      <li>Strengthen email security by purging messages, blocking malicious domains and driving incident response workflows.</li>
+      <li>Build SIEM detection rules in KQL, aligned with MITRE ATT&amp;CK, to improve alert accuracy and cut false positives.</li>
+      <li>Investigate endpoints with CrowdStrike EDR, analyzing suspicious processes and behaviors.</li>
+      <li>Document findings and recommendations for the SOC knowledge base and escalation reports.</li>
+    </ul></div>
+  </div>
+  <div class="job card reveal">
+    <div class="when"><b>Mar 2025<br>to Jun 2025</b><span>Noida</span></div>
+    <div><h3>Data Analyst <small>MPS Limited</small></h3>
+    <ul>
+      <li>Migrated and validated datasets with integrity checks and structured cleaning.</li>
+      <li>Queried and analyzed data in Google BigQuery and Excel, work similar to SOC log analysis.</li>
+      <li>Automated workflows with Python scripts, reducing manual effort.</li>
+      <li>Applied HTML tagging and loaded validated data into publishing systems.</li>
+    </ul></div>
+  </div>
+  <div class="job card reveal">
+    <div class="when"><b>May 2024<br>to Mar 2025</b><span>Noida</span></div>
+    <div><h3>IT Associate <small>Cavisson Systems</small></h3>
+    <ul>
+      <li>Delivered APM solutions for SaaS and PaaS deployments, integrating agents to monitor reliability and performance.</li>
+      <li>Monitored and analyzed logs to troubleshoot anomalies, skills that carry directly into SOC and IR work.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="cases" class="sec">
+  <h2>Case files</h2>
+  <div class="two">
+    <article class="card case reveal">
+      <p class="cid">Case 01</p>
+      <h3>Email Security Project</h3>
+      <p class="muted">Diageo Business Services</p>
+      <ul>
+        <li>Triaged the CSI mailbox for spam, phishing and third-party incident reports.</li>
+        <li>Investigated malicious links, URLs, IPs and documents, and made sure they were remediated on time.</li>
+        <li>Carried out blocking and purging requests for compromised domains and addresses.</li>
+        <li>Ran log investigations to find anomalies and possible threats.</li>
+      </ul>
+      <p class="res">Outcome: stronger enterprise email security and faster incident response.</p>
+    </article>
+    <article class="card case reveal">
+      <p class="cid">Case 02</p>
+      <h3>Data Migration and Validation</h3>
+      <p class="muted">Springer Nature</p>
+      <ul>
+        <li>Migrated datasets into editorial platforms with strict validation.</li>
+        <li>Queried and analyzed data with Google BigQuery and Excel, using SOC-style log analysis methods.</li>
+        <li>Automated workflows with Python scripts.</li>
+        <li>Ran data gap analysis to improve content quality.</li>
+      </ul>
+      <p class="res">Outcome: less manual effort and better content quality.</p>
+    </article>
+  </div>
+</section>
+
+<section id="skills" class="sec">
+  <h2>Skills and certifications</h2>
+  <div class="three">
+    <div class="card reveal"><h3>Security</h3><ul class="chips"><li>Threat detection</li><li>Incident response</li><li>SOC monitoring</li><li>Vulnerability management</li><li>Threat hunting</li><li>Malware analysis</li><li>Dark web monitoring</li><li>Email security</li><li>Cyber threat intelligence</li></ul></div>
+    <div class="card reveal"><h3>Platforms</h3><ul class="chips"><li>Microsoft Sentinel</li><li>Splunk</li><li>CrowdStrike</li><li>Microsoft Defender</li><li>Recorded Future</li><li>ServiceNow</li><li>VMRay Sandbox</li><li>Wiz</li><li>Prophet AI</li></ul></div>
+    <div class="card reveal"><h3>Technical</h3><ul class="chips"><li>KQL</li><li>Python automation</li><li>Google BigQuery</li><li>Excel data validation</li><li>HTML tagging</li></ul></div>
+  </div>
+  <div class="certs">
+    <div class="cert card reveal"><b>SC-200</b><span>Security Operations Analyst</span></div>
+    <div class="cert card reveal"><b>SC-900</b><span>Security, Compliance and Identity Fundamentals</span></div>
+    <div class="cert card reveal"><b>AZ-900</b><span>Azure Fundamentals</span></div>
+    <div class="cert card reveal"><b>Splunk L1</b><span>TCA Splunk Security Analytics</span></div>
+  </div>
+</section>
+
+<section id="contact" class="sec">
+  <div class="cta reveal">
+    <h2>Need an analyst who documents everything?</h2>
+    <p>I’m open to SOC L2 and incident response roles. Email is the quickest way to reach me.</p>
+    <a class="mail" href="mailto:alokbaral108@gmail.com">alokbaral108@gmail.com</a>
+    <div class="btns"><button class="btn solid" id="copy" type="button">Copy email</button><a class="btn solid" href="tel:+918368051657">Call +91-8368051657</a></div>
+    <p class="cstatus" id="copy-status" role="status" aria-live="polite"></p>
+  </div>
+  <footer><span>© 2026 Alok Baral</span><a href="#home">Back to top</a></footer>
+</section>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
